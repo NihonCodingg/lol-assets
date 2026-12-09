@@ -1,58 +1,58 @@
 {
   "schemaVersion": "2.1.0",
-  "startedAt": "2026-11-17T22:53:18Z",
-  "finishedAt": "2026-11-17T23:24:10Z",
-  "durationSeconds": 1851.421,
+  "startedAt": "2026-12-09T16:47:23Z",
+  "finishedAt": "2026-12-09T17:08:52Z",
+  "durationSeconds": 1289.895,
   "ok": true,
-  "gameVersion": "16.23.1",
-  "runId": "44194317775",
+  "gameVersion": "16.24.1",
+  "runId": "48353437932",
   "counts": {
-    "assets": 27782,
+    "assets": 27900,
     "champions": 173,
-    "skins": 2145,
+    "skins": 2149,
     "categories": 10,
     "assetsByCategory": {
-      "champion": 18661,
-      "emote": 2437,
+      "champion": 18741,
+      "emote": 2456,
       "item": 863,
       "map": 5,
       "position": 5,
-      "profile_icon": 5158,
+      "profile_icon": 5177,
       "rank": 10,
       "rune": 77,
       "summoner_spell": 34,
       "ward": 532
     },
     "assetsBySource": {
-      "cdragon": 12027,
-      "ddragon": 15755
+      "cdragon": 12110,
+      "ddragon": 15790
     }
   },
   "bytes": {
-    "index": 19424280,
-    "catalogGzip": 67498,
-    "largestShardGzip": 317480,
-    "describedAssets": 2322710759
+    "index": 19802967,
+    "catalogGzip": 67561,
+    "largestShardGzip": 318639,
+    "describedAssets": 2337268638
   },
   "source": {
-    "files": 38434,
-    "imagesMeasured": 15766,
-    "imagesSkipped": 22310,
+    "files": 36808,
+    "imagesMeasured": 15801,
+    "imagesSkipped": 20649,
     "caseMismatches": 52
   },
   "merge": {
     "winnersBySource": {
-      "ddragon": 9618,
-      "cdragon": 9043
+      "ddragon": 9634,
+      "cdragon": 9107
     },
     "losersBySource": {
-      "cdragon": 616
+      "cdragon": 748
     },
     "exclusiveBySource": {
-      "ddragon": 9038,
-      "cdragon": 9031
+      "ddragon": 8922,
+      "cdragon": 9095
     },
-    "ties": 616,
+    "ties": 748,
     "resolutionWins": 0
   }
 }

@@ -1,8 +1,7 @@
 {
   "schemaVersion": "2.1.0",
-  "generatedAt": "2026-11-17T22:53:18Z",
-  "checkedAt": "2026-12-08T04:23:58Z",
-  "currentVersion": "16.23.1",
+  "generatedAt": "2026-12-09T16:47:23Z",
+  "currentVersion": "16.24.1",
   "generation": {
     "indexer": 5,
     "categories": [
@@ -20,81 +19,81 @@
   },
   "versions": [
     {
-      "gameVersion": "16.23.1",
-      "indexedAt": "2026-11-17T22:53:18Z",
+      "gameVersion": "16.24.1",
+      "indexedAt": "2026-12-09T16:47:23Z",
       "assetsCopied": false,
       "catalog": {
-        "url": "catalog-899cfe9286f3.json",
+        "url": "catalog-250b75c44e18.json",
         "champions": 173,
-        "skins": 2145,
-        "bytes": 810644,
-        "sha256": "899cfe9286f32c36b1cb589103d0995a4ee775a2cdf0d32a3221bdad09db368d"
+        "skins": 2149,
+        "bytes": 811950,
+        "sha256": "250b75c44e184462c266cc2ab931605ffecdbdb6bea7bf15d5597e77158b68a5"
       },
-      "totalAssets": 27782,
-      "totalBytes": 2322710759,
+      "totalAssets": 27900,
+      "totalBytes": 2337268638,
       "shards": [
         {
           "category": "item",
-          "url": "index-item-bcd2ca0b805c.json",
+          "url": "index-item-dad939a82b75.json",
           "assets": 863,
           "bytes": 616358,
-          "sha256": "bcd2ca0b805c1d72d0d0719b825544f5b833149536c4886f2a044dfc2dc65bbc"
+          "sha256": "dad939a82b7568f627a32aac77ed838cd5998b038a01c792a03766c87bf12bfb"
         },
         {
           "category": "summoner_spell",
-          "url": "index-summoner_spell-ff258cf2294a.json",
+          "url": "index-summoner_spell-b99721fc2b9d.json",
           "assets": 34,
           "bytes": 21724,
-          "sha256": "ff258cf2294aa346fa49a7b5d83c11aed44f9c4bb40f33a9a53ce1dd901e240c"
+          "sha256": "b99721fc2b9d5e0fffee5982926341b08c1fb5607c3ebbe8ed50dec3feb8d52e"
         },
         {
           "category": "profile_icon",
-          "url": "index-profile_icon-24a8147a23ab.json",
-          "assets": 5158,
-          "bytes": 2791366,
-          "sha256": "24a8147a23abec47665f6636dce3cb8dcc23b7fe2c0135c462e3200765b0021d"
+          "url": "index-profile_icon-801a29e07fe0.json",
+          "assets": 5177,
+          "bytes": 2801664,
+          "sha256": "801a29e07fe07f08e6200759e24ef575cb0ee92edbd97e6fcb7355e2be9829fa"
         },
         {
           "category": "rune",
-          "url": "index-rune-8b64a88a96d1.json",
+          "url": "index-rune-30ccd0fdf39a.json",
           "assets": 77,
           "bytes": 50795,
-          "sha256": "8b64a88a96d104f27631ab1b8b24907557fa369e2a7fdd0da5ab68d52e643e7a"
+          "sha256": "30ccd0fdf39a8ffda3004657682905aee851e12c7b6e2f53893023f84237f325"
         },
         {
           "category": "map",
-          "url": "index-map-a7c45f180848.json",
+          "url": "index-map-5bea041dd869.json",
           "assets": 5,
           "bytes": 2941,
-          "sha256": "a7c45f180848686a496c9726ab5cfcf90e5d98dd43cd76d7ba7b69f796f9fb2e"
+          "sha256": "5bea041dd869f2b906d844d14fadddfda27b34ad38f210d707644adad65029df"
         },
         {
           "category": "emote",
-          "url": "index-emote-3111d868190d.json",
-          "assets": 2437,
-          "bytes": 1546387,
-          "sha256": "3111d868190d069fe100b27eb1eb47a1c27efc59117421ea9afa3384f957b801"
+          "url": "index-emote-a6707d57475c.json",
+          "assets": 2456,
+          "bytes": 1558622,
+          "sha256": "a6707d57475cd86a3f997c05738859b88275013b2e6ae2d8b15ed377914008ea"
         },
         {
           "category": "ward",
-          "url": "index-ward-9f7daf42d3bb.json",
+          "url": "index-ward-81b5828f0ed2.json",
           "assets": 532,
-          "bytes": 323605,
-          "sha256": "9f7daf42d3bb504c935b8ff85e96547874147b5b23f401e9ca9c90c5d773bdcc"
+          "bytes": 323642,
+          "sha256": "81b5828f0ed27776d710aa25af88147e21763860a9414f4a25b3982a9ca423a4"
         },
         {
           "category": "rank",
-          "url": "index-rank-1e13d17ea0ce.json",
+          "url": "index-rank-9886d571e2d1.json",
           "assets": 10,
-          "bytes": 6322,
-          "sha256": "1e13d17ea0ce9e22557705c97ea210ef0298ae5eadc33fc6f344ac2b16c36adc"
+          "bytes": 6323,
+          "sha256": "9886d571e2d1dec3c2113b6511be87a4bb2678b22dd2560f56f4b76f0dde9968"
         },
         {
           "category": "position",
-          "url": "index-position-39c96d9a002c.json",
+          "url": "index-position-ee5a903a17ff.json",
           "assets": 5,
           "bytes": 3132,
-          "sha256": "39c96d9a002ce9f57ca4ab3f662b8fa82076663edc70668dfb04c6fea2833454"
+          "sha256": "ee5a903a17ff5d664c178d29378fcf614bc65d406baefe4fd36f949b763f33af"
         }
       ]
     }
